@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "agentic-support-workflow",
+  "displayName": "Open Elements Agentic Support Workflow",
+  "version": "0.1.0",
+  "description": "Spec-driven development workflow skills for Open Elements projects: vision, spec-create, spec-implement, spec-flow, spec-review, ADRs, roadmap execution, quality review, release documentation, and more.",
+  "author": {
+    "name": "Open Elements",
+    "url": "https://open-elements.com"
+  },
+  "homepage": "https://github.com/OpenElementsLabs/agentic-support-workflow",
+  "repository": "https://github.com/OpenElementsLabs/agentic-support-workflow",
+  "license": "Apache-2.0",
+  "keywords": [
+    "open-elements",
+    "workflows",
+    "spec-driven-development",
+    "quality",
+    "release"
+  ]
+}

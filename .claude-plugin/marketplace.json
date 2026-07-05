@@ -1,0 +1,30 @@
+{
+  "name": "open-elements",
+  "owner": {
+    "name": "Open Elements",
+    "email": "hendrik.ebbers@open-elements.com"
+  },
+  "description": "Open Elements marketplace for Claude Code plugins.",
+  "plugins": [
+    {
+      "name": "agentic-support-workflow",
+      "source": "./",
+      "description": "Spec-driven development workflow skills for Open Elements projects: vision, spec-create, spec-implement, spec-flow, spec-review, ADRs, roadmap execution, quality review, release documentation, and more.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Open Elements"
+      },
+      "homepage": "https://github.com/OpenElementsLabs/agentic-support-workflow",
+      "repository": "https://github.com/OpenElementsLabs/agentic-support-workflow",
+      "license": "Apache-2.0",
+      "category": "productivity",
+      "keywords": [
+        "open-elements",
+        "workflows",
+        "spec-driven-development",
+        "quality",
+        "release"
+      ]
+    }
+  ]
+}
