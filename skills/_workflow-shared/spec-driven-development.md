@@ -197,6 +197,21 @@ Each step is:
 - **Independently verifiable** — Can be confirmed after completion
 - **Sequenced by dependency** — Earlier steps are foundations for later ones
 
+## Feature Proposals
+
+Not every feature is defined by an engineer. `docs/proposals/` holds **plain-language feature definitions written by non-technical stakeholders** (product owners, business stakeholders, customers) via `/proposal-create`. A proposal captures *what* is wanted and *why* — the problem, who it affects, the desired outcome, and concrete plain-language examples — and deliberately parks every technical decision under an *Open questions for engineering* section instead of answering it.
+
+A proposal is the non-technical rung that precedes a spec: an engineer later runs `/spec-create` on it to resolve the open questions and produce the technical `design.md` + `behaviors.md`.
+
+```
+docs/proposals/
+├── INDEX.md
+├── 001-export-my-data.md
+└── 002-weekly-summary-email.md
+```
+
+`docs/proposals/INDEX.md` tracks all proposals with a `Status` (`draft` → `ready for engineering` → `promoted`) and a *Promoted to spec* column linking the spec that was created from it. Like `vision.md` and a `done` spec, a proposal is a **frozen input record** once promoted — the business-language history is preserved, not rewritten. The full proposal document format lives in the `/proposal-create` skill.
+
 ## TODO Backlog
 
 Not every idea is ready to become a spec. `docs/TODO.md` is a lightweight backlog for half-formed ideas, deferred sub-tasks, and follow-ups that surface during planning, grilling, reviewing, or general work — things worth keeping but not yet clear enough to design.
@@ -246,7 +261,8 @@ The spec-driven workflow uses three skills:
 
 | Skill | Purpose |
 |-------|---------|
-| `/spec-create` | Create `design.md` and `behaviors.md` through interactive discussion |
+| `/proposal-create` | Capture a non-technical stakeholder's feature idea as a plain-language proposal in `docs/proposals/`, ready to hand to an engineer |
+| `/spec-create` | Create `design.md` and `behaviors.md` through interactive discussion (optionally starting from a proposal) |
 | `/spec-implement` | Generate `steps.md` from a completed spec |
 | `/spec-review` | Verify implementation completeness against design and behaviors |
 | `/spec-flow` | End-to-end GitHub flow: issue → branch → implement → review → PR |

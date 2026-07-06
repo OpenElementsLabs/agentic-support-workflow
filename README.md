@@ -25,6 +25,11 @@ idea →  │  /vision    │  product discovery → docs/vision.md
         └──────┬──────┘
                │  pick a feature
                ▼
+        ┌──────────────────┐
+        │ /proposal-create │  non-technical stakeholder defines a feature in
+        └──────┬───────────┘  plain language → docs/proposals/<id>.md
+               │  engineer picks it up
+               ▼
         ┌─────────────┐     ┌──────────────┐
         │ /spec-create│ ──► │  /adr-create │  (for architecturally
         └──────┬──────┘     └──────────────┘   significant decisions)
@@ -45,7 +50,8 @@ idea →  │  /vision    │  product discovery → docs/vision.md
 | Skill | What it does |
 | --- | --- |
 | `/vision` | Product discovery — turns an idea into `docs/vision.md`. |
-| `/spec-create` | Plans a feature or bug fix into a `design.md` + `behaviors.md` spec through interactive discussion. |
+| `/proposal-create` | Non-technical stakeholders define a feature in plain language → `docs/proposals/<id>.md`, ready for an engineer to turn into a spec. |
+| `/spec-create` | Plans a feature or bug fix into a `design.md` + `behaviors.md` spec through interactive discussion (optionally from a proposal). |
 | `/adr-create` | Captures an architecturally significant decision as an Architecture Decision Record. |
 | `/spec-implement` | Turns a spec into an ordered task plan (`steps.md`). |
 | `/spec-flow` | End-to-end orchestration: issue → branch → implement → review → PR. |
