@@ -4,7 +4,7 @@ license: Apache-2.0
 metadata:
   source: https://github.com/open-elements/claude-base
   author: Open Elements
-description: Plan a feature or bug fix by creating a structured specification. Starts from a GitHub issue or a description, produces a design document and behavioral scenarios (given-when-then) through interactive discussion. Use this skill when the user wants to plan a new feature, fix a complex bug, or define the technical approach for a ticket before implementation.
+description: Plan a feature or bug fix by creating a structured specification. Starts from a GitHub issue, a feature proposal (docs/proposals/), or a description, produces a design document and behavioral scenarios (given-when-then) through interactive discussion. Use this skill when the user wants to plan a new feature, fix a complex bug, define the technical approach for a ticket before implementation, or turn a non-technical proposal into a technical spec.
 ---
 
 # Create Specification
@@ -20,7 +20,15 @@ Before starting, read `../_workflow-shared/spec-driven-development.md` for the f
 Accept one of the following as starting point:
 - A **GitHub issue URL** — fetch the issue details using `gh issue view`.
   If `gh` is not available, use `WebFetch` to retrieve the issue content from the URL instead.
+- A **feature proposal** under `docs/proposals/` — a plain-language definition written by a non-technical stakeholder via `/proposal-create`.
 - A **free-text description** from the user
+
+**If starting from a proposal:** This is the non-technical → technical handoff. Read the proposal in full and treat it as the authoritative statement of *what* the stakeholder wants — do not silently redefine the problem. Then:
+- Seed the design's Summary, Goals, and Non-goals from the proposal's Problem, Desired outcome, and Out of scope.
+- **Work through the proposal's *Open questions for engineering* one by one with the engineer** — these are the technical decisions the stakeholder deliberately left open, and each must be resolved (or recorded under *Open questions* in `design.md`) before the design is complete. This is the core of the handoff; do not skip it.
+- Carry the proposal's plain-language Examples forward as the basis for `behaviors.md` scenarios (step 6), making them precise and testable.
+- The proposal is a **frozen input record** — do not edit it. When the spec is created, set the proposal's status to `promoted` and record the new spec ID in `docs/proposals/INDEX.md`.
+- If something in the proposal is genuinely unclear or a resolved engineering decision changes what the stakeholder can expect, note it for the stakeholder rather than guessing.
 
 **If no GitHub issue exists yet:** Every feature or bug fix should be tracked by a GitHub issue — there should be no PR without a corresponding issue. Before proceeding with the spec, offer to help the user draft a GitHub issue first. Write a suggested issue title and body (with description, context, and acceptance criteria) that the user can review, adjust, and create on GitHub themselves. **Do not create the issue on GitHub** — the user does that. Once the issue exists, continue with the spec using the issue as the starting point.
 
