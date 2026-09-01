@@ -63,6 +63,7 @@ idea →  │  /vision    │  product discovery → docs/vision.md
 | `/reproducible-builds-check` | Checks a build for reproducibility. |
 | `/release-doc` | Generates release notes / upgrade documentation. |
 | `/todo-capture` | Captures TODOs and follow-ups into durable tracking. |
+| `/prototype` | Builds throwaway code that answers one unresolved design question — a shareable HTML state-model demo or several structurally different UI variants. |
 | `/grill-me` | Relentless Socratic interview that stress-tests a plan, spec, or design. |
 
 Trigger a workflow by typing its slash command (namespaced, e.g. `/agentic-support-workflow:spec-create`) or by describing the task in natural language — Claude matches your request to the right skill.

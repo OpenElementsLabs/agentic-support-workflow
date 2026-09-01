@@ -4,6 +4,19 @@ All notable changes to this plugin are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres
 to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.0] - 2026-09-01
+
+### Added
+
+- `prototype` skill — writes throwaway code that answers **one** unresolved design
+  question. Two branches: a single self-contained, shareable HTML file (labelled
+  state panel, free-play buttons, guided walkthrough tabs over a DOM-free pure
+  logic module) for *"does this state model feel right?"*, and several
+  structurally different UI variants on one route (floating switcher plus
+  `?variant=`) for *"what should this look like?"*. The answer lands in `main`
+  (spec, ADR, issue, or TODO); the prototype itself is committed to a
+  `prototype/<name>` branch off `main` and never merged.
+
 ## [0.2.0] - 2026-07-06
 
 ### Added

@@ -10,7 +10,7 @@
       "name": "agentic-support-workflow",
       "source": "./",
       "description": "Spec-driven development workflow skills for Open Elements projects: vision, spec-create, spec-implement, spec-flow, spec-review, ADRs, roadmap execution, quality review, release documentation, and more.",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "author": {
         "name": "Open Elements"
       },

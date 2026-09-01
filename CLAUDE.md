@@ -49,6 +49,7 @@ Key invariants that hold across skills (defined in `_workflow-shared/spec-driven
 - **All spec documents are written in English**, regardless of the conversation language.
 - `/roadmap-execute` runs the whole pipeline autonomously over a `docs/roadmap.md`, delegating each step to a fresh sub-agent to keep the orchestrator's context lean.
 - `/grill-me` is a dependency of `/vision` and `/adr-create`, which invoke it to stress-test thinking before writing.
+- `/prototype` is a standalone side-branch, not a pipeline stage: it settles a single design question that discussion cannot resolve and feeds the one-line answer back into `/spec-create`, `/adr-create`, or `/grill-me`. Its code never reaches `main` — it is committed to a `prototype/<name>` branch off `main` and never merged, with only the decision landing in `docs/`.
 
 The quality skills enforce Open Elements thresholds against target projects: **backend ≥80% / frontend ≥70% test coverage**, reproducible builds, and the rules in `conventions/`.
 
