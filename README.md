@@ -10,7 +10,7 @@ Install from inside Claude Code:
 
 ```
 /plugin marketplace add OpenElementsLabs/agentic-support-workflow
-/plugin install agentic-support-workflow@open-elements-workflow
+/plugin install agentic-support-workflow@open-elements
 ```
 
 Skills are namespaced under the plugin, e.g. `/agentic-support-workflow:spec-create`.

@@ -1,8 +1,8 @@
 {
-  "name": "open-elements-workflow",
+  "name": "open-elements",
   "owner": {
     "name": "Open Elements",
-    "email": "hendrik.ebbers@open-elements.com"
+    "email": "info@open-elements.com"
   },
   "description": "Open Elements marketplace for Claude Code plugins.",
   "plugins": [
